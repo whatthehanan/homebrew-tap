@@ -1,6 +1,6 @@
 cask "vein" do
-  version "0.3.2"
-  sha256 "9cec462cf4ea5d372a2d4791ff66e543088b361a9fdfa6b4df2cf3c39fea6ea2"
+  version "0.4.0"
+  sha256 "65576235e74ac946f17036268b7374b34742ea0df2f6882809ccdb76d490aec0"
 
   url "https://github.com/whatthehanan/vein/releases/download/v#{version}/Vein-#{version}-macos-arm64.zip"
   name "Vein"
