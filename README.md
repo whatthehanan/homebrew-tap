@@ -8,7 +8,7 @@ brew install --cask whatthehanan/tap/tablehatch
 
 It needs macOS 15 or later on Apple silicon. TableHatch isn't notarized by Apple, so macOS blocks it the first time. Try to open it once, then go to System Settings → Privacy & Security and choose **Open Anyway**.
 
-TableHatch was called Vein until 0.4.0. If you installed `vein`, quit it and run `brew update && brew upgrade --cask tablehatch`. Your connections and passwords are kept.
+TableHatch was called Vein until 0.4.0. If you installed `vein`, quit it and run `brew update && brew upgrade --cask whatthehanan/tap/tablehatch`. Your connections and passwords are kept.
 
 ## Update for a new release
 
