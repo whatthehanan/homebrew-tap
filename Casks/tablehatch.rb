@@ -1,6 +1,6 @@
 cask "tablehatch" do
-  version "0.6.0"
-  sha256 "2388cdc89bdf8bc3b6b6fa147e12147701da0aca16392856a3bb65fe1cbb02ef"
+  version "0.7.0"
+  sha256 "91a181df843f4248d9d8cfcfc84448e54de8cb1ffcf960a015db5a948e66f355"
 
   url "https://github.com/whatthehanan/tablehatch/releases/download/v#{version}/TableHatch-#{version}-macos-arm64.zip"
   name "TableHatch"
